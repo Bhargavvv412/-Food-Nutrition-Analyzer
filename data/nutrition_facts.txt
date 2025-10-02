@@ -1,0 +1,78 @@
+Apple
+Calories: 95
+Carbohydrates: 25g
+Protein: 0.5g
+Fat: 0.3g
+Fiber: 4.4g
+Vitamin C: 14% DV
+
+Banana
+Calories: 105
+Carbohydrates: 27g
+Protein: 1.3g
+Fat: 0.3g
+Fiber: 3.1g
+Potassium: 422mg
+
+Orange
+Calories: 62
+Carbohydrates: 15.4g
+Protein: 1.2g
+Fat: 0.2g
+Fiber: 3.1g
+Vitamin C: 116% DV
+
+Broccoli
+Calories: 55
+Carbohydrates: 11g
+Protein: 4.6g
+Fat: 0.5g
+Fiber: 5.1g
+Vitamin K: 116% DV
+
+Chicken Breast (100g)
+Calories: 165
+Carbohydrates: 0g
+Protein: 31g
+Fat: 3.6g
+Vitamin B6: 30% DV
+
+Rice (1 cup, cooked)
+Calories: 206
+Carbohydrates: 45g
+Protein: 4.3g
+Fat: 0.4g
+Fiber: 0.6g
+
+Almonds (28g / 1oz)
+Calories: 164
+Carbohydrates: 6g
+Protein: 6g
+Fat: 14g
+Fiber: 3.5g
+Vitamin E: 37% DV
+Magnesium: 19% DV
+
+Milk (1 cup, whole)
+Calories: 149
+Carbohydrates: 12g
+Protein: 8g
+Fat: 8g
+Calcium: 28% DV
+Vitamin D: 24% DV
+
+Egg (1 large)
+Calories: 72
+Carbohydrates: 0.6g
+Protein: 6.3g
+Fat: 5g
+Vitamin B12: 21% DV
+Vitamin D: 6% DV
+
+Oats (1 cup, cooked)
+Calories: 154
+Carbohydrates: 27g
+Protein: 6g
+Fat: 3g
+Fiber: 4g
+Iron: 12% DV
